@@ -14,7 +14,7 @@ CARPETAS = ["decisiones", "errores", "lecciones", "reuniones", "guias"]
 CAMPOS = ["tipo", "id", "titulo", "fecha", "autor", "revisor", "estado",
           "etiquetas", "confidencialidad", "fuentes"]
 ESTADOS = {"vigente", "revisar", "obsoleto"}
-NIVELES = {"equipo", "restringido"}  # rojo no se sube nunca
+NIVELES = {"equipo"}  # repositorio público: restringido y rojo no se suben
 
 
 def leer_campos(texto):
