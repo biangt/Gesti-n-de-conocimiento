@@ -1,6 +1,6 @@
 # Gestión del conocimiento · Fitmesh
 
-Repositorio de la **etapa 2** de la estrategia de Gestión del Conocimiento del proyecto *Sistema Escalable de Asignación de Rutinas Multidisciplinarias*. La estrategia completa está en Confluence, espacio GDP, página *Gestión del Conocimiento*.
+Base de conocimiento reutilizable del equipo: aquí viven las decisiones, errores, lecciones y guías, para consultarlas desde cualquier proyecto (D-008). Nace en el proyecto *Sistema Escalable de Asignación de Rutinas Multidisciplinarias*. La estrategia completa está en Confluence, espacio GDP, página *Gestión del Conocimiento*.
 
 ## Estructura
 
@@ -9,7 +9,7 @@ Repositorio de la **etapa 2** de la estrategia de Gestión del Conocimiento del 
 | `decisiones/` | Registros D-nnn: qué se decidió, alternativas y motivo |
 | `errores/` | Registros E-nnn: síntoma, causa raíz, solución y prevención |
 | `lecciones/` | Registros L-nnn: qué pasó, qué aprendimos y qué recomendamos |
-| `reuniones/` | Registros R-nnn: resumen, acuerdos y próximos pasos |
+| `reuniones/` | Los registros de reuniones se llevan en Confluence (D-008) |
 | `guias/` | Guías técnicas reutilizables |
 | `plantillas/` | Una plantilla por tipo de registro |
 | `scripts/` | Validación de los registros |
@@ -21,6 +21,12 @@ Repositorio de la **etapa 2** de la estrategia de Gestión del Conocimiento del 
 3. Una persona **distinta del autor** revisa: corrige nombres y términos, comprueba que no haya datos inventados y asigna la confidencialidad.
 4. El chequeo automático (`scripts/validar_registros.py`) verifica los campos obligatorios, que autor y revisor sean distintos y que solo haya registros de nivel `equipo`.
 5. Con la aprobación del revisor se fusiona. Desde ese momento el registro es vigente.
+
+## Cómo se busca
+
+1. Escribir una palabra clave o etiqueta en el buscador de GitHub, dentro de este repositorio (por ejemplo, *base de datos*).
+2. Abrir el registro y revisar que su estado sea `vigente`.
+3. Si no aparece ningún registro, no consta.
 
 ## Reglas
 
