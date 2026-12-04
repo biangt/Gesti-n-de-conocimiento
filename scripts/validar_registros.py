@@ -4,7 +4,7 @@
 Comprueba que cada archivo de decisiones/, errores/, lecciones/, reuniones/ y
 guias/ tenga los campos obligatorios, que autor y revisor sean personas
 distintas, que el estado y la confidencialidad tengan un valor permitido y que
-no haya registros de nivel rojo.
+solo haya registros de nivel equipo.
 """
 import pathlib
 import re
@@ -14,7 +14,7 @@ CARPETAS = ["decisiones", "errores", "lecciones", "reuniones", "guias"]
 CAMPOS = ["tipo", "id", "titulo", "fecha", "autor", "revisor", "estado",
           "etiquetas", "confidencialidad", "fuentes"]
 ESTADOS = {"vigente", "revisar", "obsoleto"}
-NIVELES = {"equipo", "restringido"}  # rojo no se sube nunca
+NIVELES = {"equipo"}  # repositorio público: restringido y rojo no se suben
 
 
 def leer_campos(texto):
